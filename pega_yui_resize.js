@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.2
 */
 
 /*
@@ -1636,6 +1635,6 @@ Changes:
     })();
     /*BUG-159902: Dev tip for the ENG-12590.*/
     if(typeof(pega) != "undefined"){
-        pega.register("resize", pega.util.Resize, {version: "2.5.2", build: "1076"});
+        pega.register("resize", pega.util.Resize, {version: "Pega-YUI", build: "1076"});
     }
     //static-content-hash-trigger-GCC

@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.2
 */
 /*
 Bug-1087: Made following changes:
@@ -2133,5 +2132,5 @@ BUG-37961 - commented 'this.set('scroll', this._lastScroll);' in expand(). 'scro
 
     pega.widget.LayoutUnit = LayoutUnit;
 })();
-pega.register("layout", pega.widget.Layout, {version: "2.5.2", build: "1076"});
+pega.register("layout", pega.widget.Layout, {version: "Pega-YUI", build: "1076"});
 //static-content-hash-trigger-GCC
