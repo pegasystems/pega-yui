@@ -2,7 +2,6 @@
 Copyright (c) 2010, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.com/yui/license.html
-version: 2.8.1
 */
 /**
  * Provides methods to parse JSON strings and convert objects to JSON strings.
@@ -535,5 +534,5 @@ version: 2.8.1
     pega.lang.JSON.isValid = pega.lang.JSON.isSafe;
     
     })();
-    pega.register("json", pega.lang.JSON, {version: "2.8.1", build: "19"});
+    pega.register("json", pega.lang.JSON, {version: "Pega-YUI", build: "19"});
     //static-content-hash-trigger-GCC

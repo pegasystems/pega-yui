@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.1
 */
 /**
  * The pega object is the single global object used by YUI Library.  It
@@ -137,13 +136,11 @@ pega.log = function(msg, cat, src) {
  * @static
  * @param {String}   name    the name of the module (event, slider, etc)
  * @param {Function} mainClass a reference to class in the module.  This
- *                             class will be tagged with the version info
- *                             so that it will be possible to identify the
- *                             version that is in use when multiple versions
- *                             have loaded
+ *                             class will be tagged with the Pega fork
+ *                             identifier and module build.
  * @param {Object}   data      metadata object for the module.  Currently it
- *                             is expected to contain a "version" property
- *                             and a "build" property at minimum.
+ *                             is expected to contain the "Pega-YUI"
+ *                             identifier as "version" and a "build" property.
  */
 pega.register = function(name, mainClass, data) {
     var mods = pega.env.modules;
@@ -198,15 +195,13 @@ pega.env = pega.env || {
  * Returns the version data for the specified module:
  *      <dl>
  *      <dt>name:</dt>      <dd>The name of the module</dd>
- *      <dt>version:</dt>   <dd>The version in use</dd>
+ *      <dt>version:</dt>   <dd>The Pega fork identifier</dd>
  *      <dt>build:</dt>     <dd>The build number in use</dd>
- *      <dt>versions:</dt>  <dd>All versions that were registered</dd>
+ *      <dt>versions:</dt>  <dd>All fork identifiers that were registered</dd>
  *      <dt>builds:</dt>    <dd>All builds that were registered.</dd>
  *      <dt>mainClass:</dt> <dd>An object that was was stamped with the
- *                 current version and build. If 
- *                 mainClass.VERSION != version or mainClass.BUILD != build,
- *                 multiple versions of pieces of the library have been
- *                 loaded, potentially causing issues.</dd>
+ *                 current fork identifier and build. A BUILD mismatch can
+ *                 indicate that multiple builds of a module have loaded.</dd>
  *       </dl>
  *
  * @method getVersion
@@ -971,7 +966,7 @@ pega.augment = pega.lang.augmentProto;
  */
 pega.extend = pega.lang.extend;
 
-pega.register("pega", pega, {version: "2.5.1", build: "984"});
+pega.register("pega", pega, {version: "Pega-YUI", build: "984"});
 /**
  * Provides a mechanism to fetch remote resources and
  * insert them into a document
@@ -1633,7 +1628,7 @@ pega.util.Get = function() {
     };
 }();
 
-pega.register("get", pega.util.Get, {version: "2.5.1", build: "984"});
+pega.register("get", pega.util.Get, {version: "Pega-YUI", build: "984"});
 /**
  * Provides dynamic loading for the YUI library.  It includes the dependency
  * info for the library, and will automatically pull in dependencies for

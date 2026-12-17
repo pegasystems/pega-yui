@@ -2,7 +2,6 @@
 Copyright (c) 2007, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.2.2
 */
 /**
  * The treeview widget is a generic tree building tool.
@@ -2245,4 +2244,4 @@ pega.widget.TVFadeOut.prototype = {
     }
 };
 
-pega.register("treeview", pega.widget.TreeView, {version: "2.2.2", build: "204"});
+pega.register("treeview", pega.widget.TreeView, {version: "Pega-YUI", build: "204"});

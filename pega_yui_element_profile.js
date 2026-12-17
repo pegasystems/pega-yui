@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.1
 */
 /**
  * Provides Attribute configurations.
@@ -1003,4 +1002,4 @@ var _registerHTMLAttr = function(key, map) {
 pega.augment(pega.util.Element, AttributeProvider);
 })();
 
-pega.register("element", pega.util.Element, {version: "2.5.1", build: "984"});
+pega.register("element", pega.util.Element, {version: "Pega-YUI", build: "984"});

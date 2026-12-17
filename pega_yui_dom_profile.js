@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.1
 */
 /**
  * The dom module provides helper methods for manipulating Dom elements.
@@ -1263,4 +1262,4 @@ pega.util.Point = function(x, y) {
 
 pega.util.Point.prototype = new pega.util.Region();
 
-pega.register("dom", pega.util.Dom, {version: "2.5.1", build: "984"});
+pega.register("dom", pega.util.Dom, {version: "Pega-YUI", build: "984"});

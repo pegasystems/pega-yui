@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.2
 Bug-3440 : Updated "Center()" API to calculate TOP style property appropiately. Retain this API when upgrading to next higher version.
 BUG-44845 : Code marked with bug id
 
@@ -7817,5 +7816,5 @@ BUG-44845 : Code marked with bug id
 
 })();
 
-pega.register("container", pega.widget.Module, {version: "2.5.2", build: "1076"});
+pega.register("container", pega.widget.Module, {version: "Pega-YUI", build: "1076"});
 //static-content-hash-trigger-GCC

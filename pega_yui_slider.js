@@ -2,7 +2,6 @@
 Copyright (c) 2010, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.com/yui/license.html
-version: 2.8.2r1
 */
 /**
  * The Slider component is a UI control that enables the user to adjust 
@@ -2065,4 +2064,4 @@ version: 2.8.2r1
     pega.widget.DualSlider = DualSlider;
     
     })();
-    pega.register("slider", pega.widget.Slider, {version: "2.8.2r1", build: "7"});
+    pega.register("slider", pega.widget.Slider, {version: "Pega-YUI", build: "7"});

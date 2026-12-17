@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.1
 */
 /**
  * The Connection Manager provides a simplified interface to the XMLHttpRequest
@@ -1394,7 +1393,7 @@ pega.util.Connect = {
 };
 
 pega.register("connection", pega.util.Connect, {
-    version: "2.5.1",
+    version: "Pega-YUI",
     build: "984"
 });
 //static-content-hash-trigger-GCC

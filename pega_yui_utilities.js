@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.2
 */
 if (typeof pega == "undefined" || !pega) {
     var pega = {};
@@ -403,7 +402,7 @@ pega.lang = pega.lang || {};
     pega.extend = A.extend;
 })();
 pega.register("yahoo", pega, {
-    version: "2.5.2",
+    version: "Pega-YUI",
     build: "1076"
 });
 pega.util.Get = function() {
@@ -669,7 +668,7 @@ pega.util.Get = function() {
     };
 }();
 pega.register("get", pega.util.Get, {
-    version: "2.5.2",
+    version: "Pega-YUI",
     build: "1076"
 });
 (function() {
@@ -2276,7 +2275,7 @@ pega.util.Point = function(A, B) {
 };
 pega.util.Point.prototype = new pega.util.Region();
 pega.register("dom", pega.util.Dom, {
-    version: "2.5.2",
+    version: "Pega-YUI",
     build: "1076"
 });
 pega.util.CustomEvent = function(D, B, C, A) {
@@ -3238,7 +3237,7 @@ pega.util.KeyListener.KEY = {
     UP: 38
 };
 pega.register("event", pega.util.Event, {
-    version: "2.5.2",
+    version: "Pega-YUI",
     build: "1076"
 });
 pega.util.Connect = {
@@ -3887,7 +3886,7 @@ pega.util.Connect = {
     }
 };
 pega.register("connection", pega.util.Connect, {
-    version: "2.5.2",
+    version: "Pega-YUI",
     build: "1076"
 });
 (function() {
@@ -4539,7 +4538,7 @@ pega.util.Easing = {
     B.Scroll = D;
 })();
 pega.register("animation", pega.util.Anim, {
-    version: "2.5.2",
+    version: "Pega-YUI",
     build: "1076"
 });
 if (!pega.util.DragDropMgr) {
@@ -5807,7 +5806,7 @@ pega.extend(pega.util.DDTarget, pega.util.DragDrop, {
     }
 });
 pega.register("dragdrop", pega.util.DragDropMgr, {
-    version: "2.5.2",
+    version: "Pega-YUI",
     build: "1076"
 });
 pega.util.Attribute = function(B, A) {
@@ -6260,11 +6259,11 @@ pega.util.Attribute.prototype = {
     pega.augment(pega.util.Element, F);
 })();
 pega.register("element", pega.util.Element, {
-    version: "2.5.2",
+    version: "Pega-YUI",
     build: "1076"
 });
 pega.register("utilities", pega, {
-    version: "2.5.2",
+    version: "Pega-YUI",
     build: "1076"
 });
 //static-content-hash-trigger-YUI

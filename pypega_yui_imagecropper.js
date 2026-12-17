@@ -1,5 +1,4 @@
 /*
-version: 2.9.0
 */
 /**
  * @description <p>Creates a Image Cropper control.</p>
@@ -881,5 +880,5 @@ version: 2.9.0
     
     })();
     
-    pega.register("imagecropper", pega.widget.ImageCropper, {version: "2.9.0", build: "2800"});
+    pega.register("imagecropper", pega.widget.ImageCropper, {version: "Pega-YUI", build: "2800"});
     //static-content-hash-trigger-YUI

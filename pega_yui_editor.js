@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.2
 */
 
 /*
@@ -8826,4 +8825,4 @@ var Dom = pega.util.Dom,
 */
 
 })();
-pega.register("editor", pega.widget.Editor, {version: "2.5.2", build: "1076"});
+pega.register("editor", pega.widget.Editor, {version: "Pega-YUI", build: "1076"});

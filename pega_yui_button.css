@@ -1,0 +1,161 @@
+/*Processed by CSS px appender upgrade activity*/
+/*
+Copyright (c) 2008, Yahoo! Inc. All rights reserved.
+Code licensed under the BSD License:
+http://developer.yahoo.net/yui/license.txt
+*/
+.yui-button{
+	display:-moz-inline-box;
+	display:inline-block;
+	vertical-align:text-bottom;
+}
+
+.yui-button .first-child{
+	display:block;
+}
+
+.yui-button button,.yui-button a{
+	display:block;
+	border:none;
+	margin:0;
+}
+
+.yui-button button{
+	background-color:transparent;
+	cursor:pointer;
+}
+
+.yui-button a{
+	text-decoration:none;
+}
+
+.yui-skin-pega .yui-button{
+	border-width:1px 0;
+	border-style:solid;
+	border-color:#808080;
+	background:url(sprite.png) repeat-x 0 0;
+	margin:auto .25em;
+}
+
+.yui-skin-pega .yui-button .first-child{
+	border-width:0 1px;
+	border-style:solid;
+	border-color:#808080;
+	margin:0 -1px;
+}
+
+.yui-skin-pega .yui-button button,.yui-skin-pega .yui-button a{
+	padding:0 10px;
+	font-size:93%;
+	line-height:2;
+	min-height:2em;
+	color:#000;
+}
+
+.yui-skin-pega .yui-split-button button,.yui-skin-pega .yui-menu-button button{
+	padding-right:20px;
+	background-position:right center;
+	background-repeat:no-repeat;
+}
+
+.yui-skin-pega .yui-menu-button button{
+	background-image:url(menu_button_arrow.png);
+}
+
+.yui-skin-pega .yui-split-button button{
+	background-image:url(split_button_arrow.png);
+}
+
+.yui-skin-pega .yui-button-focus{
+	border-color:#7D98B8;
+	background-position:0 -1300px;
+}
+
+.yui-skin-pega .yui-button-focus .first-child{
+	border-color:#7D98B8;
+}
+
+.yui-skin-pega .yui-button-focus button,.yui-skin-pega .yui-button-focus a{
+	color:#000;
+}
+
+.yui-skin-pega .yui-split-button-focus button{
+	background-image:url(split-button-arrow-focus.png);
+}
+
+.yui-skin-pega .yui-button-hover{
+	border-color:#7D98B8;
+	background-position:0 -1300px;
+}
+
+.yui-skin-pega .yui-button-hover .first-child{
+	border-color:#7D98B8;
+}
+
+.yui-skin-pega .yui-button-hover button,.yui-skin-pega .yui-button-hover a{
+	color:#000;
+}
+
+.yui-skin-pega .yui-split-button-hover button{
+	background-image:url(split-button-arrow-hover.png);
+}
+
+.yui-skin-pega .yui-button-active{
+	border-color:#7D98B8;background-position:0 -1700px;
+}
+
+.yui-skin-pega .yui-button-active .first-child{
+	border-color:#7D98B8;
+}
+
+.yui-skin-pega .yui-button-active button,.yui-skin-pega .yui-button-active a{
+	color:#000;
+}
+
+.yui-skin-pega .yui-split-button-activeoption{
+	border-color:#808080;
+	background-position:0 0;
+}
+
+.yui-skin-pega .yui-split-button-activeoption .first-child{
+	border-color:#808080;
+}
+
+.yui-skin-pega .yui-split-button-activeoption button{
+	background-image:url(split-button-arrow-active.png);
+}
+
+.yui-skin-pega .yui-radio-button-checked,.yui-skin-pega .yui-checkbox-button-checked{
+	border-color:#304369;
+	background-position:0 -1400px;
+}
+
+.yui-skin-pega .yui-radio-button-checked .first-child,.yui-skin-pega .yui-checkbox-button-checked .first-child{
+	border-color:#304369;
+}
+
+.yui-skin-pega .yui-radio-button-checked button,.yui-skin-pega .yui-checkbox-button-checked button{
+	color:#fff;
+}
+
+.yui-skin-pega .yui-button-disabled{
+	border-color:#ccc;
+	background-position:0 -1500px;
+}
+
+.yui-skin-pega .yui-button-disabled .first-child{
+	border-color:#ccc;
+}
+
+.yui-skin-pega .yui-button-disabled button,.yui-skin-pega .yui-button-disabled a{
+	color:#A6A6A6;
+	cursor:default;
+}
+
+.yui-skin-pega .yui-menu-button-disabled button{
+	background-image:url(menu_button_arrow.png);
+}
+
+.yui-skin-pega .yui-split-button-disabled button{
+	background-image:url(split-button-arrow-disabled.png);
+}

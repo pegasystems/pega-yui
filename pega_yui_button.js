@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.2
 */
 
 /* 
@@ -4728,4 +4727,4 @@ Change #1 :In destroy, made call to purgeElement recursive --> to purge the chil
     });
 
 })();
-pega.register("button", pega.widget.Button, {version: "2.5.2", build: "1076"});
+pega.register("button", pega.widget.Button, {version: "Pega-YUI", build: "1076"});

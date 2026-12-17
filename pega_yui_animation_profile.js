@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.1
 */
 (function() {
 
@@ -1381,5 +1380,5 @@ version: 2.5.1
     
         Y.Scroll = Scroll;
     })();
-    pega.register("animation", pega.util.Anim, {version: "2.5.1", build: "984"});
+    pega.register("animation", pega.util.Anim, {version: "Pega-YUI", build: "984"});
     

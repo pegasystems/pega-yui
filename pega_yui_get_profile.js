@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.1
 */
 /**
  * Provides a mechanism to fetch remote resources and
@@ -681,4 +680,4 @@ pega.util.Get = function() {
     };
 }();
 
-pega.register("get", pega.util.Get, {version: "2.5.1", build: "984"});
+pega.register("get", pega.util.Get, {version: "Pega-YUI", build: "984"});

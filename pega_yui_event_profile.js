@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.1
 */
 
 /**
@@ -2429,4 +2428,4 @@ pega.util.KeyListener.KEY = {
     TAB          : 9,
     UP           : 38
 };
-pega.register("event", pega.util.Event, {version: "2.5.1", build: "984"});
+pega.register("event", pega.util.Event, {version: "Pega-YUI", build: "984"});

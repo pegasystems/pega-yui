@@ -2,7 +2,6 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-version: 2.5.1
 */
 /**
  * The drag and drop utility provides a framework for building drag and drop
@@ -3543,5 +3542,5 @@ if (!pega.util.DragDropMgr) {
             return ("DDTarget " + this.id);
         }
     });
-    pega.register("dragdrop", pega.util.DragDropMgr, {version: "2.5.1", build: "984"});
+    pega.register("dragdrop", pega.util.DragDropMgr, {version: "Pega-YUI", build: "984"});
     //static-content-hash-trigger-GCC
