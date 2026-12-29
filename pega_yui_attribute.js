@@ -3,7 +3,7 @@
  * @namespace pega.util
  * @class Attribute
  * @constructor
- * @param hash {Object} The intial Attribute.
+ * @param hash {Object} The initial Attribute.
  * @param {pega.util.AttributeProvider} The owner of the Attribute instance.
  */
 
@@ -68,7 +68,7 @@ pega.util.Attribute.prototype = {
     
 	/**
      * The method to use when setting the attribute's value.
-     * The method recieves the new value as the only argument.
+     * The method receives the new value as the only argument.
 	 * @property method
 	 * @type Function
 	 */

@@ -2,7 +2,7 @@
 Copyright (c) 2008, Yahoo! Inc. All rights reserved.
 Code licensed under the BSD License:
 http://developer.yahoo.net/yui/license.txt
-Bug-3440 : Updated "Center()" API to calculate TOP style property appropiately. Retain this API when upgrading to next higher version.
+Bug-3440 : Updated "Center()" API to calculate TOP style property appropriately. Retain this API when upgrading to next higher version.
 BUG-44845 : Code marked with bug id
 
 */
@@ -903,7 +903,7 @@ BUG-44845 : Code marked with bug id
 
         /**
         * The class's constructor function
-        * @property contructor
+        * @property constructor
         * @type Function
         */
         constructor: Module,
@@ -1835,7 +1835,7 @@ BUG-44845 : Code marked with bug id
     * Overlay is a Module that is absolutely positioned above the page flow. It 
     * has convenience methods for positioning and sizing, as well as options for 
     * controlling zIndex and constraining the Overlay's position to the current 
-    * visible viewport. Overlay also contains a dynamicly generated IFRAME which 
+    * visible viewport. Overlay also contains a dynamically generated IFRAME which 
     * is placed beneath it for Internet Explorer 6 and 5.x so that it will be 
     * properly rendered above SELECT elements.
     * @namespace pega.widget
@@ -3395,7 +3395,7 @@ BUG-44845 : Code marked with bug id
     
         /**
         * The class's constructor function
-        * @property contructor
+        * @property constructor
         * @type Function
         */
         constructor: OverlayManager,

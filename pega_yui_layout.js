@@ -6,15 +6,15 @@ http://developer.yahoo.net/yui/license.txt
 /*
 Bug-1087: Made following changes:
 1)In initAttributes added a if(size in pixels<0) for this.setAttributeConfig('height' {...and this.setAttributeConfig('width', {
-Task-8423: Collapsable/Expandable button has to be enabled in accessbility mode. Following changes are made
+Task-8423: Collapsable/Expandable button has to be enabled in accessibility mode. Following changes are made
 1)In _createClip function the anchor tag is added inside the collapsable div
-2)In this.setAttributeConfig('collapse', {, the method is modified to get the anchor tag inside the div. In both the casses the class collapse is added to the anchor tag.
+2)In this.setAttributeConfig('collapse', {, the method is modified to get the anchor tag inside the div. In both the cases the class collapse is added to the anchor tag.
 
 reddn@in.pega.com
 1)Removed couple of 'set' api calls in the 'resize' api of LayoutUnit. This has been done to improve performance while resizing the panel.
 
 REDDN :-
-Task-21143:- Removed 'resize' api call from the 'render' API to improve Layout intialization performance. 
+Task-21143:- Removed 'resize' api call from the 'render' API to improve Layout initialization performance. 
 
 KUMAR4 :-
 BUG-37961 - commented 'this.set('scroll', this._lastScroll);' in expand(). 'scroll' is already set in resize(), which is called just before the commented line of code.
@@ -553,7 +553,7 @@ BUG-37961 - commented 'this.set('scroll', this._lastScroll);' in expand(). 'scro
                 this.addClass('yui-layout');
                 this._setupElements();
             }
-	   /* REDDN :- Task-21143:- Removed 'resize' api call to improve Layout intialization performance. */
+	   /* REDDN :- Task-21143:- Removed 'resize' api call to improve Layout initialization performance. */
             /*this.resize();*/
             this._rendered = true;
             this.fireEvent('render');

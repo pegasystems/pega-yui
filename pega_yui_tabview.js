@@ -1,7 +1,7 @@
 /*
  Change #1 :Updated proto.DOMEventHandler() to resolve the click event issue in the Accordion content Div
 
- Change#2 : Added harness wevent handler for handling both window resize and layout resize
+ Change#2 : Added harness event handler for handling both window resize and layout resize
  */
 
  pega.namespace("pega.ui");
@@ -60,9 +60,9 @@
      var Event = pega.util.Event;
      var Tab = pega.ui.Tab;
  
-     //Moving this functionality outside the initEvents method so it can leverage isDCTabView optimiztion
+     //Moving this functionality outside the initEvents method so it can leverage isDCTabView optimization
      //Currently this info is not available at the time of object instantiation.
-     //TODO: possible scope for rewrite here to get this information to the contructor.
+     //TODO: possible scope for rewrite here to get this information to the constructor.
      proto.setHarnessHeaderIconsHeightWidth = function() {
          var isFormatSubTabbed, processFurther, ele;
          ele = this.get("element");
@@ -77,7 +77,7 @@
              var tabsUL = this._tabParent;
              if (tabsUL && tabsUL.offsetHeight != 0) {
                  //var tabsULHeight = tabsUL.offsetHeight + "px";
-                 // Initialize width and height dynamicly.
+                 // Initialize width and height dynamically.
                  //this._harnessHeaderIcons.style.height = Event.isIE ? (parseInt(tabsULHeight, 10) - 2 + "px") : tabsULHeight;
                  this._harnessHeaderIcons.style.height = tabsUL.lastChild.offsetHeight + "px";
              }
@@ -97,7 +97,7 @@
  
           if(tabsUL && tabsUL.offsetHeight != 0){
           //var tabsULHeight = tabsUL.offsetHeight + "px";
-          // Initialize width and height dynamicly.
+          // Initialize width and height dynamically.
           //this._harnessHeaderIcons.style.height = Event.isIE ? (parseInt(tabsULHeight, 10) - 2 + "px") : tabsULHeight;
           this._harnessHeaderIcons.style.height = tabsUL.lastChild.offsetHeight + "px";
           }
@@ -623,7 +623,7 @@
          }
  
          var activate = function(e, tabObj) {
-           // BUG-44883 Checkbox doesn’t work in Tab and Accordian header modes becuase of preventing the default behavior of the event. To fix this bug added below tagName condition.
+           // BUG-44883 Checkbox doesn’t work in Tab and Accordion header modes because of preventing the default behavior of the event. To fix this bug added below tagName condition.
            var target = pega.util.Event.getTarget(e);
            if (!target || !target.tagName || !target.tagName.match(/^(input|select|textarea)$/gi)) {
              pega.util.Event.preventDefault(e);

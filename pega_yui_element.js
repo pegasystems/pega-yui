@@ -8,7 +8,7 @@ http://developer.yahoo.net/yui/license.txt
  * @namespace pega.util
  * @class Attribute
  * @constructor
- * @param hash {Object} The intial Attribute.
+ * @param hash {Object} The initial Attribute.
  * @param {pega.util.AttributeProvider} The owner of the Attribute instance.
  */
 
@@ -73,7 +73,7 @@ pega.util.Attribute.prototype = {
     
 	/**
      * The method to use when setting the attribute's value.
-     * The method recieves the new value as the only argument.
+     * The method receives the new value as the only argument.
 	 * @property method
 	 * @type Function
 	 */
@@ -368,7 +368,7 @@ pega.util.Attribute.prototype = {
          * @method setAttributeConfig
          * @param {String} key The attribute's name.
          * @param {Object} map A key-value map of attribute properties
-         * @param {Boolean} init Whether or not this should become the intial config.
+         * @param {Boolean} init Whether or not this should become the initial config.
          */
         setAttributeConfig: function(key, map, init) {
             this._configs = this._configs || {};
@@ -386,7 +386,7 @@ pega.util.Attribute.prototype = {
          * @method configureAttribute
          * @param {String} key The attribute's name.
          * @param {Object} map A key-value map of attribute properties
-         * @param {Boolean} init Whether or not this should become the intial config.
+         * @param {Boolean} init Whether or not this should become the initial config.
          * @deprecated Use setAttributeConfig
          */
         configureAttribute: function(key, map, init) {
@@ -394,7 +394,7 @@ pega.util.Attribute.prototype = {
         },
         
         /**
-         * Resets an attribute to its intial configuration. 
+         * Resets an attribute to its initial configuration. 
          * @method resetAttributeConfig
          * @param {String} key The attribute's name.
          * @private

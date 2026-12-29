@@ -215,7 +215,7 @@ var getElementsByQuery = function(root, query){
  };
  
  /**
-  * Funtion to find the outerHTML of an Element
+  * Function to find the outerHTML of an Element
   * @method getOuterHTML
   * @param {element} HTML Element
   * @return the Inner HTML
@@ -243,7 +243,7 @@ var getElementsByQuery = function(root, query){
  };
  
  /**
-  * Funtion to fire event
+  * Function to fire event
   * @method fireEvent
   * @param {element} HTML Element on which event has to be fired
   * @param {event} eventname eg: change
