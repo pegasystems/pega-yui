@@ -175,7 +175,7 @@
          * @method setAttributeConfig
          * @param {String} key The attribute's name.
          * @param {Object} map A key-value map of attribute properties
-         * @param {Boolean} init Whether or not this should become the intial config.
+         * @param {Boolean} init Whether or not this should become the initial config.
          */
         setAttributeConfig: function(key, map, init) {
             var configs = this._configs || {};
@@ -193,7 +193,7 @@
          * @method configureAttribute
          * @param {String} key The attribute's name.
          * @param {Object} map A key-value map of attribute properties
-         * @param {Boolean} init Whether or not this should become the intial config.
+         * @param {Boolean} init Whether or not this should become the initial config.
          * @deprecated Use setAttributeConfig
          */
         configureAttribute: function(key, map, init) {
@@ -201,7 +201,7 @@
         },
         
         /**
-         * Resets an attribute to its intial configuration. 
+         * Resets an attribute to its initial configuration. 
          * @method resetAttributeConfig
          * @param {String} key The attribute's name.
          * @private

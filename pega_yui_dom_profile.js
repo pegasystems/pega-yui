@@ -19,7 +19,7 @@ http://developer.yahoo.net/yui/license.txt
     
     pega.env._id_counter = pega.env._id_counter || 0;     // for use with generateId (global to save state if Dom is overwritten)
 
-    // brower detection
+    // browser detection
     var isOpera = pega.env.ua.opera,
         isSafari = pega.env.ua.webkit, 
         isGecko = pega.env.ua.gecko,

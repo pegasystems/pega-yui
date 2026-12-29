@@ -24,7 +24,7 @@ pega.util.Dom.getElementsBy = function(method, tag, root, apply) {
 }
 
 /*
-@public  - Function to removae all the html elements with a given tag name.  This function wraps Dom.getElementsBy(....)
+@public  - Function to remove all the html elements with a given tag name.  This function wraps Dom.getElementsBy(....)
 @param method <Function> - A boolean method for testing elements which receives the element as its only argument.
 @param tag <String> (optional) The tag name of the elements being collected
 @param root <String | HTMLElement> (optional) The HTMLElement or an ID to use as the starting point
@@ -52,10 +52,10 @@ return htmlText.replace(new RegExp('(?:<script.*?>)((\n|\r|.)*?)(?:<\/script>)',
 };
 
 /**
-* Returns the unescape HTML
+* Returns the unescaped HTML
 * @method unescapeHTML
 * @param {htmlTextVal} HTML Text
-* @return the unescape HTML
+* @return the unescaped HTML
 */
 pega.util.Dom.unescapeHTML = function(htmlTextVal) {
 var div = document.createElement('div');
@@ -71,7 +71,7 @@ return div.childNodes[0] ? (div.childNodes.length > 1 ?
 /**
 * @method stripTags
 * @param {textVal}
-* @return the HTML with out tags
+* @return the HTML without tags
 */
 pega.util.Dom.stripTags = function(textVal) {
 return textVal.replace(/<\/?[^>]+>/gi, '');
@@ -149,8 +149,8 @@ clearEventProps(oEls);
 
 }
 
-/* takes an element and updated its innerHTML by brute force.
-@param Object$inputField - element whoose innerHTML has to be updated
+/* takes an element and updates its innerHTML by brute force.
+@param Object$inputField - element whose innerHTML has to be updated
 
 */
 pega.util.Dom.updateInnerHTML = function(inputField) { // if the inputField ID string has been passed in, get the inputField object
@@ -191,7 +191,7 @@ if (inputField.checked) {
 
 /* gets all the input,select and textarea in passed element
 updates innerHTML of all elements by brute force
-required for Firefox and Safari (IE handles this on it's own)
+required for Firefox and Safari (IE handles this on its own)
 @param Object$elem - element holding all input,select and textarea elements
 */
 
